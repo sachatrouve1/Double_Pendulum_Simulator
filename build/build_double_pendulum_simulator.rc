@@ -1,0 +1,23 @@
+0 ICON "../lib/pendulum.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904E4"
+        BEGIN
+            VALUE "CompanyName", "Lieutenant Tesla"
+            VALUE "FileDescription", "Double pendulum simulator (GUI)."
+            VALUE "InternalName", "Double pendulum simlator"
+            VALUE "LegalCopyright", "Lieutenant Tesla (c) 2023"
+            VALUE "OriginaleFilename", "double_pendulum_simulator.exe"
+            VALUE "ProductName", "Double pendulum simlator"
+            VALUE "ProductVersion", "1,0,0,0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
